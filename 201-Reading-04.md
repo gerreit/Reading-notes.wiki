@@ -1,0 +1,4 @@
+* Begin with a statement addressing why this topic matters as it relates to what you are studying in this module.
+> Everything is going to run into an error and stop working inevitably. Troubleshooting will be a major part of any career in tech. Having a process to go through such as concretely identifying the issue, how to replicate it, makes your life easier. Especially when it happens again you will have documentation to fall back on, or pass onto others.
+* If there are no questions provided, summarize and explain this topic via an analogy from your previous work or home experience
+> It's like when some people keep journals, they document what they did for that day or whoever long they write it. Only in this case the journal is specifically for problems that happen and the steps taken on how to replicate and fix it.
