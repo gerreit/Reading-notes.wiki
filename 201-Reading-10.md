@@ -1,0 +1,5 @@
+* Begin with a statement addressing why this topic matters as it relates to what you are studying in this module.
+> Veeam is a virtual machine backup tool. It can do things like create backups of running VMs, restoring personal files only, restoring the entire VM to a specific place and alot of other features. This is useful to anyone who uses a VM, whether that be a business or someone who just has one on their computer since you get a robust set of tools to back up your VM for when something inevitably goes wrong. 
+
+* If there are no questions provided, summarize and explain this topic via an analogy from your previous work or home experience.
+> It makes me think of windows restore but much more robust and can include personal files. I dont really have any experience using any tools like this since I only really ever used basic backup tools, so its hard to draw an analogy.
