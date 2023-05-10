@@ -1,0 +1,5 @@
+* Begin with a statement addressing why this topic matters as it relates to what you are studying in this module.
+> The amazon EC2 cloud is a hyper visor that is hosted on the cloud. This allows anyone to run an OS while being able to get by only using a relatively cheap computer. This also means that no matter what happens your own pc will be unaffected. Due to this all happening on the cloud this means this all accessible from anywhere as long as you have an internet connection
+
+* If there are no questions provided, summarize and explain this topic via an analogy from your previous work or home experience.
+> Its like how for banks you can access your account and money from anywhere as long as you have a connection. The only real analogy that I can think of for virtual machines it reminds me of isolation, since in the case of isolation if you get sick it wont spread
