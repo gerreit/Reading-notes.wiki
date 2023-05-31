@@ -1,4 +1,5 @@
-
+* Why is this important?
+> CIDR is the format for IPv4 addresses, and network segmentation is a important fall back for minimizing the impact caused by cyber attacks
 
 *What is CIDR notation? a CIDR block
 > CIDR block is a bunch of CIDR notations and CIDR notations are the name of the format IPv4s are presented in
