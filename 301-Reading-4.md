@@ -1,6 +1,9 @@
 Reading
 [VirtualBox Network Settings Guide](https://www.nakivo.com/blog/virtualbox-network-setting-guide/)
 
+* Why is this important?
+> VMs are commonly used in work places and you would want to know when to use which network setting for a VM
+
 * Which network mode in VirtualBox can be used to emulate unplugging the Ethernet cable from the network?
 > Not attached
 
